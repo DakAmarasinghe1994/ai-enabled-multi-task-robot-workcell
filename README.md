@@ -101,7 +101,7 @@ Download the trained YOLO model:
 [Download my_model1.pt](https://drive.google.com/file/d/14nqeBTfiZt28odT7dN9USUvqWQyW35h6/view?usp=drive_link)
 
 After downloading, place `my_model1.pt` in the location expected
-by the model-loading path in `sender4.py`.
+by the model-loading path in `alltest9.py` and `sender4.py`.
 
 ## Setup and Execution
 
