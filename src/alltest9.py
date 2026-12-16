@@ -9,7 +9,7 @@ import time
 import signal
 import sys
 from collections import Counter
-from ColorDetection1 import color_det1  # Your custom color detection module
+from ColorDetection1 import color_det1  # Custom color detection module
 
 
 def iou(box1, box2):
